@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Allow Crossplane to manage the `giantswarm-*-muster-history` S3 buckets (the same actions as the observability buckets), for the run-history database backups of muster. Without this the `Bucket` managed resource stays `Synced=False` with `AccessDenied ... s3:CreateBucket`, and `ClusterCrossplaneResourcesNotReady` pages.
+
 ## [8.8.0] - 2026-11-12
 
 ### Fixed
