@@ -41,7 +41,7 @@ Follow the instructions in the [onboarding directory](./onboarding/README.md) to
 - **VPC management** (when not BYO VPC): Create/manage VPCs, subnets, route tables, internet gateways, and NAT gateways
 - **DNS management**: Full Route53, Route53 Domains, and Route53 Resolver permissions
 - **IAM management**: Create/manage roles and instance profiles for cluster nodes and services
-- **EKS support** (optional): Full EKS cluster and node group management, including add-ons and Fargate profiles
+- **EKS support** (optional): Full EKS cluster and node group management, including add-ons, Fargate profiles and access entries
 - **Storage**: S3 bucket management for cluster artifacts and backups
 - **Service integration**: EventBridge rules, SQS queues, Secrets Manager, and service-linked role creation
 - **Crossplane support**: Additional permissions for infrastructure provisioning via Crossplane (this part will be moved to a separate IAM role; see below)

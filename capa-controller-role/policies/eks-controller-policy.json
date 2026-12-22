@@ -118,7 +118,15 @@
                 "eks:CreateFargateProfile",
                 "eks:DeleteFargateProfile",
                 "eks:ListIdentityProviderConfigs",
-				"eks:DescribeIdentityProviderConfig"
+				"eks:DescribeIdentityProviderConfig",
+                "eks:CreateAccessEntry",
+                "eks:DeleteAccessEntry",
+                "eks:DescribeAccessEntry",
+                "eks:UpdateAccessEntry",
+                "eks:ListAccessEntries",
+                "eks:AssociateAccessPolicy",
+                "eks:DisassociateAccessPolicy",
+                "eks:ListAssociatedAccessPolicies"
             ],
             "Resource": [
                 "*"

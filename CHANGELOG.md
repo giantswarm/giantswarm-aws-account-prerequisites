@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Allow the CAPA controller to manage EKS access entries and their access policies, which CAPA needs for clusters with authentication mode `API_AND_CONFIG_MAP` or `API`. Without this CAPA stops reconciling those clusters with `AccessDeniedException ... eks:ListAccessEntries`, so they get no OIDC provider and no add-on updates.
+
 ## [8.8.0] - 2026-11-12
 
 ### Fixed
