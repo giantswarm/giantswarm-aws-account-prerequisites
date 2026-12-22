@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [8.9.0] - 2026-12-22
+
 ### Added
 
 - Allow the CAPA controller to manage EKS access entries and their access policies, which CAPA needs for clusters with authentication mode `API_AND_CONFIG_MAP` or `API`. Without this CAPA stops reconciling those clusters with `AccessDeniedException ... eks:ListAccessEntries`, so they get no OIDC provider and no add-on updates.
@@ -447,7 +449,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First release.
 
-[Unreleased]: https://github.com/giantswarm/giantswarm-aws-account-prerequisites/compare/v8.8.0...HEAD
+[Unreleased]: https://github.com/giantswarm/giantswarm-aws-account-prerequisites/compare/v8.9.0...HEAD
+[8.9.0]: https://github.com/giantswarm/giantswarm-aws-account-prerequisites/compare/v8.8.0...v8.9.0
 [8.8.0]: https://github.com/giantswarm/giantswarm-aws-account-prerequisites/compare/v8.7.0...v8.8.0
 [8.7.0]: https://github.com/giantswarm/giantswarm-aws-account-prerequisites/compare/v8.6.3...v8.7.0
 [8.6.3]: https://github.com/giantswarm/giantswarm-aws-account-prerequisites/compare/v8.6.2...v8.6.3
